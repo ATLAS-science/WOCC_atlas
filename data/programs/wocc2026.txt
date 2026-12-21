@@ -1,0 +1,9 @@
+# WOCC 2026 (3rd WOCC), held with ICS 2026
+# source: https://kth-scalab.github.io/events/wocc26; dblp (conf/ics) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote The Paradigm Shift in Serverless Performance Prediction: From Analytical Models to Machine Learning | Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+@invited Exploring Dynamic Memory Scaling of HPC workloads on Kubernetes: Lessons learned from Empirical to Reinforcement Learning approaches | Ivy Peng {Ivy Peng Dblpbgfxaaid}
+@invited Interactive and Urgent HPC: Challenges and Opportunities | Thierry Goubier {Thierry Goubier Dblpjixgejh}
+Controlled Granularity Tuning for Log-Based Anomaly Detection in Converged HPC-Cloud Environments | Dumo Ngwenya {Dumo Ngwenya Dblpebgxjeba}; Dhouha Kbaier {Dhouha Kbaier Dblpjgxbbedi}; Patrick Wong {Patrick Wong Dblpfjxjagi}
+Running Containers in HPC Inside Private, User-Level Network Overlays | Giannis Petsis {Giannis Petsis Dblpecbxcffj}; Antony Chazapis {Antony Chazapis Dblpdaxdggh}; Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}

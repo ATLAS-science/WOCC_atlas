@@ -1,0 +1,5 @@
+# One row per edition of WOCC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2023	1	isc	May 25, 2023	Hamburg, Germany	https://kth-scalab.github.io/events/wocc23
+2	2024	2	isc	May 16, 2024	Hamburg, Germany	https://kth-scalab.github.io/events/wocc24
+3	2026	3	ics	July 6, 2026	Belfast, UK	https://carv-ics-forth.github.io/wocc/

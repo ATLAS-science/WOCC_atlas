@@ -1,0 +1,11 @@
+# WOCC 2024 (2nd WOCC), held with ISC 2024
+# source: https://kth-scalab.github.io/events/wocc24; dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Serverless at the Convergence of Edge, Cloud and HPC: Issues and Perspectives | Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}
+@invited Containers, HPC, and Cloud: A personal interpretation of "Reinventing HPC" | Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}
+Cluster in the Cloud - Scalable, Heterogeneous Compute Clusters for HPC, HTC and AI in the Public Cloud or On-Premise | Matt Williams {Matt Williams Dblphcxcjch}; Christopher Edsall {Christopher Edsall Dblpdbjxcfec}; Christopher J. Woods {Christopher J. Woods Dblpfbxgfge}; Sadaf R. Alam {Sadaf R. Alam Dblpgcxdhhd}
+A User-Oriented Portable, Reproducible, and Scalable Software Ecosystem | Alfio Lazzaro {Alfio Lazzaro Dblpgixbabab}; Utz-Uwe Haus {Utz-Uwe Haus Dblpebxbfcg}; Sandrine Charousset {Sandrine Charousset Dblpdjdxfddb}; Nina Mujkanovic {Nina Mujkanovic Dblpchexagjg}
+Leveraging Private Container Networks for Increased User Isolation and Flexibility on HPC Clusters | Lise Jolicoeur {Lise Jolicoeur Dblpdjdxfgfd}; François Diakhaté {François Diakhaté Dblpfdxbfdf}; Raymond Namyst {Raymond Namyst Dblphfxeeed}
+FLOTO: Beyond Bandwidth - A Framework for Adaptable, Multi-sensor Data Collection in Scientific Research | Alicia Esquivel Morel {Alicia Esquivel Morel Dblpcggxjidh}; Mark Powers {Mark Powers Dblpbfxedaa}; Kate Keahey {Kate Keahey Dblpkxkatarzynakeahey}; Zack Murry {Zack Murry Dblpdidxfahf}; Tomas Javier Sitzmann {Tomas Javier Sitzmann Dblpdjdxfiff}; Jianfeng Zhou {Jianfeng Zhou Dblphbxefgi}; Prasad Calyam {Prasad Calyam Dblpagxbdbd}
+Understanding Layered Portability from HPC to Cloud in Containerized Environments | Daniel Araújo de Medeiros {Daniel Araújo de Medeiros Dblpcjixihej}; Gabin Schieffer {Gabin Schieffer Dblpdfexgbbi}; Jacob Wahlgren {Jacob Wahlgren Dblpdcexfcdb}; Ivy Peng {Ivy Peng Dblpbgfxaaid}

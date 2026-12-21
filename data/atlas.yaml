@@ -1,0 +1,21 @@
+# Settings of the WOCC atlas. Read by tools/build_atlas.py.
+id: wocc
+short: "WOCC"
+name: "International Workshop on Converged Computing on Edge, Cloud, and HPC"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/WOCC_atlas
+site: https://zebozebo702.github.io/WOCC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at WOCC, the International Workshop on Converged Computing on Edge, Cloud, and HPC:
+  a workshop on joining three worlds: supercomputers, clouds and small computers near the user. It met in 2023 and 2024 with ISC High Performance in Hamburg and in 2026 with ICS in Belfast.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the panel of 2023 (its speakers are not in the programme), the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

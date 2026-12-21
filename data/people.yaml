@@ -1,0 +1,71 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:achilleas-tzenetopoulos-dblpchgxgdai, dblp: "276/6308"}
+  - {id: name:alfio-lazzaro-dblpgixbabab, dblp: "68/10101"}
+  - {id: name:alicia-esquivel-morel-dblpcggxjidh, dblp: "266/9837"}
+  - {id: name:ana-lucia-varbanescu-dblpgcxddba, dblp: "62/3310"}
+  - {id: name:andy-d-pimentel-dblppxandydpimentel, dblp: "p/AndyDPimentel"}
+  - {id: name:angelos-bilas-dblpjgxefhi, dblp: "96/4578"}
+  - {id: name:antony-chazapis-dblpdaxdggh, dblp: "30/3667"}
+  - {id: name:anuj-pathania-dblpbecxdbjg, dblp: "142/3196"}
+  - {id: name:benny-akesson-dblpbdxffeg, dblp: "13/5546"}
+  - {id: name:carlos-h-a-costa-dblpbbhxgbhf, dblp: "117/6175"}
+  - {id: name:christopher-edsall-dblpdbjxcfec, dblp: "319/2542"}
+  - {id: name:christopher-j-woods-dblpfbxgfge, dblp: "51/6564"}
+  - {id: name:claudia-misale-dblpbeexedaf, dblp: "144/4305"}
+  - {id: name:daniel-araujo-de-medeiros-dblpcjixihej, dblp: "298/8749"}
+  - {id: name:daniel-milroy-dblpbicxacgf, dblp: "182/0265"}
+  - {id: name:dhouha-kbaier-dblpjgxbbedi, dblp: "96/11438"}
+  - {id: name:dimitrios-soudris-dblpsxdimitriossoudris, dblp: "s/DimitriosSoudris"}
+  - {id: name:dimosthenis-masouros-dblpcadxfgcf, dblp: "203/5625"}
+  - {id: name:dossay-oryspayev-dblpbhxjhif, dblp: "17/9785"}
+  - {id: name:dumo-ngwenya-dblpebgxjeba, dblp: "416/9410"}
+  - {id: name:evgenia-smirni-dblpsxevgeniasmirni, dblp: "s/EvgeniaSmirni"}
+  - {id: name:fotis-nikolaidis-dblpccexbfbc, dblp: "224/1512"}
+  - {id: name:francois-diakhate-dblpfdxbfdf, dblp: "53/1535"}
+  - {id: name:gabin-schieffer-dblpdfexgbbi, dblp: "354/6118"}
+  - {id: name:gi-joon-nam-dblpdhxdfje, dblp: "37/3594"}
+  - {id: name:giannis-petsis-dblpecbxcffj, dblp: "421/2559"}
+  - {id: name:gokcen-kestor-dblpjbxjgjb, dblp: "91/9691"}
+  - {id: name:hyeran-jeon-dblpfgxjbcc, dblp: "56/9122"}
+  - {id: name:ignacio-laguna-dblphixfdac, dblp: "78/5302"}
+  - {id: name:ivy-peng-dblpbgfxaaid, dblp: "165/0083"}
+  - {id: name:jacob-wahlgren-dblpdcexfcdb, dblp: "324/5231"}
+  - {id: name:jay-f-lofstead-dblpdexgicd, dblp: "34/6823"}
+  - {id: name:jianfeng-zhou-dblphbxefgi, dblp: "71/4568"}
+  - {id: name:jie-ren-dblprxjierenybf, dblp: "r/JieRen-15"}
+  - {id: name:jinwook-jung-dblpdhxfieb, dblp: "37/5841"}
+  - {id: name:kate-keahey-dblpkxkatarzynakeahey, dblp: "k/KatarzynaKeahey"}
+  - {id: name:line-pouchard-dblpibxdgjc, dblp: "81/3692"}
+  - {id: name:lise-jolicoeur-dblpdjdxfgfd, dblp: "393/5653"}
+  - {id: name:luanzheng-guo-dblpcaaxibij, dblp: "200/8189"}
+  - {id: name:manolis-marazakis-dblpjaxdhae, dblp: "90/3704"}
+  - {id: name:mark-powers-dblpbfxedaa, dblp: "15/4300"}
+  - {id: name:marquita-ellis-dblpcaexffhg, dblp: "204/5576"}
+  - {id: name:matt-williams-dblphcxcjch, dblp: "72/2927"}
+  - {id: name:nina-mujkanovic-dblpchexagjg, dblp: "274/0696"}
+  - {id: name:patrick-wong-dblpfjxjagi, dblp: "59/9068"}
+  - {id: name:prasad-calyam-dblpagxbdbd, dblp: "06/1313"}
+  - {id: name:raymond-namyst-dblphfxeeed, dblp: "75/4443"}
+  - {id: name:sadaf-r-alam-dblpgcxdhhd, dblp: "62/3773"}
+  - {id: name:saeedeh-baneshi-dblpdffxcjef, dblp: "355/2945"}
+  - {id: name:sandrine-charousset-dblpdjdxfddb, dblp: "393/5331"}
+  - {id: name:sara-kokkila-schumacher-dblpcfcxcjci, dblp: "252/2928"}
+  - {id: name:sotirios-xydis-dblpbjxbdch, dblp: "19/1327"}
+  - {id: name:thierry-goubier-dblpjixgejh, dblp: "98/6497"}
+  - {id: name:tingkai-liu-dblpchaxeajb, dblp: "270/4091"}
+  - {id: name:tomas-javier-sitzmann-dblpdjdxfiff, dblp: "393/5855"}
+  - {id: name:utz-uwe-haus-dblpebxbfcg, dblp: "41/1526"}
+  - {id: name:valeria-cardellini-dblpcxvaleriacardellini, dblp: "c/ValeriaCardellini"}
+  - {id: name:volodymyr-v-kindratenko-dblphaxfdg, dblp: "70/536"}
+  - {id: name:zack-murry-dblpdidxfahf, dblp: "383/5075"}

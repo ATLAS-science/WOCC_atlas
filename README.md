@@ -1,6 +1,6 @@
 # WOCC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/WOCC_atlas/**
+**Open the atlas: https://atlas-science.github.io/WOCC_atlas/**
 
 A map of the people of **WOCC, the International Workshop on Converged Computing on Edge, Cloud, and HPC**: a workshop on joining three worlds: supercomputers, clouds and small computers near the user.
 

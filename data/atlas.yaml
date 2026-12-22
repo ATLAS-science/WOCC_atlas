@@ -3,8 +3,8 @@ id: wocc
 short: "WOCC"
 name: "International Workshop on Converged Computing on Edge, Cloud, and HPC"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/WOCC_atlas
-site: https://zebozebo702.github.io/WOCC_atlas/
+repo: https://github.com/ATLAS-science/WOCC_atlas
+site: https://atlas-science.github.io/WOCC_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at WOCC, the International Workshop on Converged Computing on Edge, Cloud, and HPC:
   a workshop on joining three worlds: supercomputers, clouds and small computers near the user. It met in 2023 and 2024 with ISC High Performance in Hamburg and in 2026 with ICS in Belfast.

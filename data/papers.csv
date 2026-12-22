@@ -1,20 +1,20 @@
-edition,year,kind,title,people,session,programme
-1,2023,keynote,Minimizing the difference between HPC and cloud: convergence of communities and technologies,Daniel Milroy,,wocc2023.txt
-1,2023,invited,Guaranteeing performance and efficiency on modern Cloud infrastructures,Achilleas Tzenetopoulos; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,,wocc2023.txt
-1,2023,paper,Running Kubernetes Workloads on HPC,Antony Chazapis; Fotis Nikolaidis; Manolis Marazakis; Angelos Bilas,,wocc2023.txt
-1,2023,paper,A GPU-Accelerated Molecular Docking Workflow with Kubernetes and Apache Airflow,Daniel Araújo de Medeiros; Gabin Schieffer; Jacob Wahlgren; Ivy Peng,,wocc2023.txt
-1,2023,paper,Cloud-Bursting and Autoscaling for Python-Native Scientific Workflows Using Ray,Tingkai Liu; Marquita Ellis; Carlos H. A. Costa; Claudia Misale; Sara Kokkila Schumacher; Jinwook Jung; Gi-Joon Nam; Volodymyr V. Kindratenko,,wocc2023.txt
-1,2023,paper,"Understanding System Resilience for Converged Computing of Cloud, Edge, and HPC",Luanzheng Guo; Jay F. Lofstead; Jie Ren; Ignacio Laguna; Gokcen Kestor; Line Pouchard; Dossay Oryspayev; Hyeran Jeon,,wocc2023.txt
-1,2023,paper,Estimating the Energy Consumption of Applications in the Computing Continuum with iFogSim,Saeedeh Baneshi; Ana Lucia Varbanescu; Anuj Pathania; Benny Akesson; Andy D. Pimentel,,wocc2023.txt
-2,2024,keynote,"Serverless at the Convergence of Edge, Cloud and HPC: Issues and Perspectives",Valeria Cardellini,,wocc2024.txt
-2,2024,invited,"Containers, HPC, and Cloud: A personal interpretation of ""Reinventing HPC""",Manolis Marazakis,,wocc2024.txt
-2,2024,paper,"Cluster in the Cloud - Scalable, Heterogeneous Compute Clusters for HPC, HTC and AI in the Public Cloud or On-Premise",Matt Williams; Christopher Edsall; Christopher J. Woods; Sadaf R. Alam,,wocc2024.txt
-2,2024,paper,"A User-Oriented Portable, Reproducible, and Scalable Software Ecosystem",Alfio Lazzaro; Utz-Uwe Haus; Sandrine Charousset; Nina Mujkanovic,,wocc2024.txt
-2,2024,paper,Leveraging Private Container Networks for Increased User Isolation and Flexibility on HPC Clusters,Lise Jolicoeur; François Diakhaté; Raymond Namyst,,wocc2024.txt
-2,2024,paper,"FLOTO: Beyond Bandwidth - A Framework for Adaptable, Multi-sensor Data Collection in Scientific Research",Alicia Esquivel Morel; Mark Powers; Kate Keahey; Zack Murry; Tomas Javier Sitzmann; Jianfeng Zhou; Prasad Calyam,,wocc2024.txt
-2,2024,paper,Understanding Layered Portability from HPC to Cloud in Containerized Environments,Daniel Araújo de Medeiros; Gabin Schieffer; Jacob Wahlgren; Ivy Peng,,wocc2024.txt
-3,2026,keynote,The Paradigm Shift in Serverless Performance Prediction: From Analytical Models to Machine Learning,Evgenia Smirni,,wocc2026.txt
-3,2026,invited,Exploring Dynamic Memory Scaling of HPC workloads on Kubernetes: Lessons learned from Empirical to Reinforcement Learning approaches,Ivy Peng,,wocc2026.txt
-3,2026,invited,Interactive and Urgent HPC: Challenges and Opportunities,Thierry Goubier,,wocc2026.txt
-3,2026,paper,Controlled Granularity Tuning for Log-Based Anomaly Detection in Converged HPC-Cloud Environments,Dumo Ngwenya; Dhouha Kbaier; Patrick Wong,,wocc2026.txt
-3,2026,paper,"Running Containers in HPC Inside Private, User-Level Network Overlays",Giannis Petsis; Antony Chazapis; Manolis Marazakis; Angelos Bilas,,wocc2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,keynote,Minimizing the difference between HPC and cloud: convergence of communities and technologies,Daniel Milroy,,,wocc2023.txt
+1,2023,invited,Guaranteeing performance and efficiency on modern Cloud infrastructures,Achilleas Tzenetopoulos; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,,,wocc2023.txt
+1,2023,paper,Running Kubernetes Workloads on HPC,Antony Chazapis; Fotis Nikolaidis; Manolis Marazakis; Angelos Bilas,,,wocc2023.txt
+1,2023,paper,A GPU-Accelerated Molecular Docking Workflow with Kubernetes and Apache Airflow,Daniel Araújo de Medeiros; Gabin Schieffer; Jacob Wahlgren; Ivy Peng,,,wocc2023.txt
+1,2023,paper,Cloud-Bursting and Autoscaling for Python-Native Scientific Workflows Using Ray,Tingkai Liu; Marquita Ellis; Carlos H. A. Costa; Claudia Misale; Sara Kokkila Schumacher; Jinwook Jung; Gi-Joon Nam; Volodymyr V. Kindratenko,,,wocc2023.txt
+1,2023,paper,"Understanding System Resilience for Converged Computing of Cloud, Edge, and HPC",Luanzheng Guo; Jay F. Lofstead; Jie Ren; Ignacio Laguna; Gokcen Kestor; Line Pouchard; Dossay Oryspayev; Hyeran Jeon,,,wocc2023.txt
+1,2023,paper,Estimating the Energy Consumption of Applications in the Computing Continuum with iFogSim,Saeedeh Baneshi; Ana Lucia Varbanescu; Anuj Pathania; Benny Akesson; Andy D. Pimentel,,,wocc2023.txt
+2,2024,keynote,"Serverless at the Convergence of Edge, Cloud and HPC: Issues and Perspectives",Valeria Cardellini,,,wocc2024.txt
+2,2024,invited,"Containers, HPC, and Cloud: A personal interpretation of ""Reinventing HPC""",Manolis Marazakis,,,wocc2024.txt
+2,2024,paper,"Cluster in the Cloud - Scalable, Heterogeneous Compute Clusters for HPC, HTC and AI in the Public Cloud or On-Premise",Matt Williams; Christopher Edsall; Christopher J. Woods; Sadaf R. Alam,,,wocc2024.txt
+2,2024,paper,"A User-Oriented Portable, Reproducible, and Scalable Software Ecosystem",Alfio Lazzaro; Utz-Uwe Haus; Sandrine Charousset; Nina Mujkanovic,,,wocc2024.txt
+2,2024,paper,Leveraging Private Container Networks for Increased User Isolation and Flexibility on HPC Clusters,Lise Jolicoeur; François Diakhaté; Raymond Namyst,,,wocc2024.txt
+2,2024,paper,"FLOTO: Beyond Bandwidth - A Framework for Adaptable, Multi-sensor Data Collection in Scientific Research",Alicia Esquivel Morel; Mark Powers; Kate Keahey; Zack Murry; Tomas Javier Sitzmann; Jianfeng Zhou; Prasad Calyam,,,wocc2024.txt
+2,2024,paper,Understanding Layered Portability from HPC to Cloud in Containerized Environments,Daniel Araújo de Medeiros; Gabin Schieffer; Jacob Wahlgren; Ivy Peng,,,wocc2024.txt
+3,2026,keynote,The Paradigm Shift in Serverless Performance Prediction: From Analytical Models to Machine Learning,Evgenia Smirni,,,wocc2026.txt
+3,2026,invited,Exploring Dynamic Memory Scaling of HPC workloads on Kubernetes: Lessons learned from Empirical to Reinforcement Learning approaches,Ivy Peng,,,wocc2026.txt
+3,2026,invited,Interactive and Urgent HPC: Challenges and Opportunities,Thierry Goubier,,,wocc2026.txt
+3,2026,paper,Controlled Granularity Tuning for Log-Based Anomaly Detection in Converged HPC-Cloud Environments,Dumo Ngwenya; Dhouha Kbaier; Patrick Wong,,,wocc2026.txt
+3,2026,paper,"Running Containers in HPC Inside Private, User-Level Network Overlays",Giannis Petsis; Antony Chazapis; Manolis Marazakis; Angelos Bilas,,,wocc2026.txt

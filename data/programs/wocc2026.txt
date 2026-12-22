@@ -1,5 +1,5 @@
 # WOCC 2026 (3rd WOCC), held with ICS 2026
-# source: https://kth-scalab.github.io/events/wocc26; dblp (conf/ics) (see the last field of each row in data/sources/items.tsv)
+# source: https://carv-ics-forth.github.io/wocc/; dblp (conf/ics) (see the last field of each row in data/sources/items.tsv)
 # Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
 # GAP: no sessions or session chairs yet.
 @keynote The Paradigm Shift in Serverless Performance Prediction: From Analytical Models to Machine Learning | Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}

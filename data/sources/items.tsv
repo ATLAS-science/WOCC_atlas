@@ -14,8 +14,8 @@ edition	kind	title	people	source
 2024	paper	Leveraging Private Container Networks for Increased User Isolation and Flexibility on HPC Clusters	Lise Jolicoeur#393/5653;François Diakhaté#53/1535;Raymond Namyst#75/4443	dblp:conf/supercomputer/JolicoeurDN24
 2024	paper	FLOTO: Beyond Bandwidth - A Framework for Adaptable, Multi-sensor Data Collection in Scientific Research	Alicia Esquivel Morel#266/9837;Mark Powers#15/4300;Kate Keahey#k/KatarzynaKeahey;Zack Murry#383/5075;Tomas Javier Sitzmann#393/5855;Jianfeng Zhou#71/4568;Prasad Calyam#06/1313	dblp:conf/supercomputer/MorelPKMSZC24
 2024	paper	Understanding Layered Portability from HPC to Cloud in Containerized Environments	Daniel Araújo de Medeiros#298/8749;Gabin Schieffer#354/6118;Jacob Wahlgren#324/5231;Ivy Peng#165/0083	dblp:conf/supercomputer/MedeirosSWP24
-2026	keynote	The Paradigm Shift in Serverless Performance Prediction: From Analytical Models to Machine Learning	Evgenia Smirni#s/EvgeniaSmirni	https://kth-scalab.github.io/events/wocc26
-2026	invited	Exploring Dynamic Memory Scaling of HPC workloads on Kubernetes: Lessons learned from Empirical to Reinforcement Learning approaches	Ivy Peng#165/0083	https://kth-scalab.github.io/events/wocc26
-2026	invited	Interactive and Urgent HPC: Challenges and Opportunities	Thierry Goubier#98/6497	https://kth-scalab.github.io/events/wocc26
+2026	keynote	The Paradigm Shift in Serverless Performance Prediction: From Analytical Models to Machine Learning	Evgenia Smirni#s/EvgeniaSmirni	https://carv-ics-forth.github.io/wocc/
+2026	invited	Exploring Dynamic Memory Scaling of HPC workloads on Kubernetes: Lessons learned from Empirical to Reinforcement Learning approaches	Ivy Peng#165/0083	https://carv-ics-forth.github.io/wocc/
+2026	invited	Interactive and Urgent HPC: Challenges and Opportunities	Thierry Goubier#98/6497	https://carv-ics-forth.github.io/wocc/
 2026	paper	Controlled Granularity Tuning for Log-Based Anomaly Detection in Converged HPC-Cloud Environments	Dumo Ngwenya#416/9410;Dhouha Kbaier#96/11438;Patrick Wong#59/9068	dblp:conf/ics/NgwenyaKW26
 2026	paper	Running Containers in HPC Inside Private, User-Level Network Overlays	Giannis Petsis#421/2559;Antony Chazapis#30/3667;Manolis Marazakis#90/3704;Angelos Bilas#96/4578	dblp:conf/ics/PetsisCMB26
